@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SOME</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <div class="slogan">
+            <div class="logo">
+                <span class="gray">S O</span>
+                <span class="blue">M E</span>
+            </div>
+            <h1>SLOGAN SLOGAN SLOGAN</h1>
+        </div>
+        <ul class="nav">
+            <li class="main">Главная</li>
+            <li>О приложении</li>
+            <li>О проекте</li>
+            <li>Скачать</li>
+            <li>Контакты</li>
+        </ul>
+        <div class="burger" onclick="toggleMenu()">
+            <div></div>
+            <div></div>
+            <div></div>
+        </div>
+        
+        <div class="modal-menu" id="modalMenu">
+            <ul>
+                <li>Главная</li>
+                <li>О приложении</li>
+                <li>О проекте</li>
+                <li>Скачать</li>
+                <li>Контакты</li>
+            </ul>
+        </div>
+        
+    </header>
+    <main>
+        <div class="wallpaper">
+            <div class="img">
+                <p>Часто ли Вы опаздываете на работу (учёбу)?</p>
+            </div>
+            <div class="img" style="position: relative;">
+                <p>Часто ли Вы опаздываете на работу (учёбу)?</p>
+                <div class="green">Да 78%</div>
+                <div class="red">Нет 22%</div>
+            </div>
+            <div class="img">
+                <p>Часто ли Вы опаздываете на работу (учёбу)?</p>
+            </div>
+        </div>
+        <div class="application">
+            <h1>О приложении</h1>
+            <div class="laptop">
+                <img src="./images/laptop.png" alt="" class="button">
+            </div>
+        </div>
+        <div class="images">
+            <img src="./images/question.png" alt="" class="img1">
+            <img src="./images/question.png" alt="" class="img2">
+            <img src="./images/question.png" alt="" class="img3">
+            <img src="./images/question.png" alt="" class="img4">
+            <img src="./images/question.png" alt="" class="img5">
+        </div>
+        <div class="project">
+            <h1>О проекте</h1>
+            <p>Курс для начинающих предпринимателей, направленный на <br>качественный результат за 6 недель. Опытные бизнесмены,<br> инвесторы и профессионалы в своем деле помогают<br> участникам на всех этапах развития их бизнеса: от<br> разработки идеи до ее реализации.</p>
+        </div>
+        <div class="download">
+            <h1>Скачать</h1>
+            <div class="android1">
+                <img src="./images/Android.png" alt="" class="android">
+                <img src="./images/aqr.png" alt="" class="qr">
+            </div>
+            <p>Курс для начинающих предпринимателей, направленный на качественный результат за 6 <br> недель. Опытные бизнесмены, инвесторы и профессионалы в своем деле помогают<br> участникам на всех этапах развития их бизнеса: от разработки идеи до ее реализации.</p>
+        </div>
+    </main>
+    <footer>
+        <h1>SOME</h1>
+        <div class="icons">
+            <a  href="https://m.vk.com/"><img class="vk" src="./images/vk-1-logo-svgrepo-com.svg" alt=""></a>
+            <a  href="https://www.instagram.com/"><img class="inst" src="./images/instagram-1-svgrepo-com.svg" alt=""></a>
+            <a href="https://www.facebook.com/?locale=ru_RU"><img  class="face" src="./images/facebook-color-svgrepo-com.svg" alt=""></a>
+            
+        </div>
+        <div class="texts">
+            <div class="contacts">
+                <h3>Контакты</h3>
+                <p>Tel:+996773255201</p>
+            </div>
+            <div class="address">
+                <h3>Адреса</h3>
+                <p>St.Turusbekova 109</p>
+            </div>
+            <div class="help">
+                <h3>Помощь</h3>
+                <p>Помощь</p>
+                <p>Помощь</p>
+                <p>Помощь</p>
+            </div>
+        </div>
+    </footer>
+    <script>
+        function toggleMenu() {
+            document.getElementById('modalMenu').classList.toggle('active');
+        }
+    </script>
+    
+</body>
+</html>
